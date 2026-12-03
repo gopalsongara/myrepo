@@ -143,6 +143,7 @@ mujhe nhi chiye koi or na tumse acha na koi or mujhe bus tumhare sath hee rehena
 mujhe pata hai tum apnee ghar walo ki soch rahe ho per mee ye nhi bol raha unko dhoka doo 
 bus mujhe ek friend banker rehene doo ager mee tumhare kabil bana too mee aounga per mere alwaa koi nhi aana chiye apki jindgi meee
 kitna acha hoga na ager hum sub sahe karke last tk sath rahe 
+ek hee dil hee kitne baar thodhgi isee||||
 
 
 /** Closing signature — shown after the heart + wish line */
