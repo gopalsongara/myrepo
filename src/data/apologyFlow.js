@@ -1,10 +1,11 @@
+
 /**
  * Apology journey + response option configuration.
  * Negative paths stay supportive and always progress forward — no infinite loops.
  */
 
 /** Change this to your name — shown above the response form */
-export const senderName = ''
+export const senderName = '';
 
 export const PHASES = {
   ENVELOPE: 'envelope',
@@ -13,9 +14,9 @@ export const PHASES = {
   SECOND_CHANCE: 'secondChance',
   RESPONSE: 'response',
   RESULT: 'result',
-}
+};
 
-export const JOURNEY_START = 'screen1'
+export const JOURNEY_START = 'screen1';
 
 export const journeyScreens = {
   screen1: {
@@ -28,6 +29,7 @@ export const journeyScreens = {
       { id: 's1-no', label: 'Not forgiven 😤', next: 'screen2', variant: 'no' },
     ],
   },
+
   screen2: {
     id: 'screen2',
     message: 'Pleaseeeee, forgive me!',
@@ -38,6 +40,7 @@ export const journeyScreens = {
       { id: 's2-no', label: 'No, still angry!', next: 'screen3', variant: 'no' },
     ],
   },
+
   screen3: {
     id: 'screen3',
     message: 'Are you really sure?',
@@ -48,6 +51,7 @@ export const journeyScreens = {
       { id: 's3-no', label: 'Yes, I am still angry', next: 'screen4', variant: 'no' },
     ],
   },
+
   screen4: {
     id: 'screen4',
     message: 'Flowers for you 🌸',
@@ -58,6 +62,7 @@ export const journeyScreens = {
       { id: 's4-no', label: 'Not yet!', next: 'screen5', variant: 'no' },
     ],
   },
+
   screen5: {
     id: 'screen5',
     message: "I promise I'll do better.",
@@ -68,6 +73,7 @@ export const journeyScreens = {
       { id: 's5-no', label: 'Prove it first!', next: 'screen6', variant: 'no' },
     ],
   },
+
   screen6: {
     id: 'screen6',
     message: 'One more chance, please?',
@@ -78,6 +84,7 @@ export const journeyScreens = {
       { id: 's6-no', label: 'I need time', next: 'screen7', variant: 'no' },
     ],
   },
+
   screen7: {
     id: 'screen7',
     message: "I don't want to lose you.",
@@ -88,6 +95,7 @@ export const journeyScreens = {
       { id: 's7-no', label: "I'm still hurt", next: 'screen8', variant: 'no' },
     ],
   },
+
   screen8: {
     id: 'screen8',
     message: 'Can we make things better?',
@@ -104,7 +112,7 @@ export const journeyScreens = {
       },
     ],
   },
-}
+};
 
 export const secondChanceOptions = [
   { id: 'start-again', label: "Yes, let's start again ❤️", tone: 'positive' },
@@ -113,7 +121,7 @@ export const secondChanceOptions = [
   { id: 'need-time', label: 'I need some time 🌸', tone: 'gentle' },
   { id: 'still-hurt', label: "I'm still hurt 💔", tone: 'gentle' },
   { id: 'need-space', label: 'I need some space.', tone: 'gentle' },
-]
+];
 
 export const responseOptions = [
   { id: 'forgive', label: 'I forgive you ❤️', tone: 'positive' },
@@ -122,7 +130,7 @@ export const responseOptions = [
   { id: 'need-time', label: 'I need some time 🌸', tone: 'gentle' },
   { id: 'still-hurt', label: "I'm still hurt 💔", tone: 'gentle' },
   { id: 'need-space', label: 'I need some space.', tone: 'gentle' },
-]
+];
 
 export const feelingOptions = [
   { id: 'happy', label: 'Happy' },
@@ -131,12 +139,11 @@ export const feelingOptions = [
   { id: 'want-to-talk', label: 'Want to talk' },
   { id: 'need-time', label: 'Need time' },
   { id: 'ready-second-chance', label: 'Ready for a second chance' },
-]
+];
 
-export const POSITIVE_TONES = new Set(['positive'])
+export const POSITIVE_TONES = new Set(['positive']);
 
 /** Main letter body — shown before the animated heart */
-/** Main letter body */
 export const APOLOGY_LETTER_BODY = `Dear Sisodiya ji ❤️
 
 maan bhi jao yaar, nhi lagta mann tumhare bina.
@@ -149,11 +156,10 @@ Bas mujhe ek friend bankar rehne do.
 Agar main tumhare kabil bana, toh main aaunga.
 Kitna achha hoga na agar hum sab sahi karke last tak saath rahein.
 
-Ek hi dil hai, kitni baar todhogi ise? ❤️
-`
+Ek hi dil hai, kitni baar todhogi ise? ❤️`;
 
 /** Closing signature */
 export const APOLOGY_LETTER_CLOSING = `With love,
-Someone who never wants to lose you. ❤️`
+Someone who never wants to lose you. ❤️`;
 
-export const YOUTUBE_VIDEO_ID = '0KozfDYK1EU'
+export const YOUTUBE_VIDEO_ID = '0KozfDYK1EU';
