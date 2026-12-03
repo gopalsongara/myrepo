@@ -136,17 +136,23 @@ export const feelingOptions = [
 export const POSITIVE_TONES = new Set(['positive'])
 
 /** Main letter body — shown before the animated heart */
+/** Main letter body */
 export const APOLOGY_LETTER_BODY = `Dear Sisodiya ji ❤️
 
-maan bhi jao yaar nhi lagta yaar mn tumhare bina yaar
-mujhe nhi chiye koi or na tumse acha na koi or mujhe bus tumhare sath hee rehena hai
-mujhe pata hai tum apnee ghar walo ki soch rahe ho per mee ye nhi bol raha unko dhoka doo 
-bus mujhe ek friend banker rehene doo ager mee tumhare kabil bana too mee aounga per mere alwaa koi nhi aana chiye apki jindgi meee
-kitna acha hoga na ager hum sub sahe karke last tk sath rahe 
-ek hee dil hee kitne baar thodhogi isee||||
+maan bhi jao yaar, nhi lagta mann tumhare bina.
+Mujhe nhi chahiye koi aur, na tumse achha koi aur.
+Mujhe bas tumhare saath hi rehna hai.
 
+Mujhe pata hai tum apne ghar walon ke baare mein soch rahe ho, par main ye nhi bol raha ki unko dhokha do.
+Bas mujhe ek friend bankar rehne do.
+
+Agar main tumhare kabil bana, toh main aaunga.
+Kitna achha hoga na agar hum sab sahi karke last tak saath rahein.
+
+Ek hi dil hai, kitni baar todhogi ise? ❤️
 `
-/** Closing signature — shown after the heart + wish line */
+
+/** Closing signature */
 export const APOLOGY_LETTER_CLOSING = `With love,
 Someone who never wants to lose you. ❤️`
 
