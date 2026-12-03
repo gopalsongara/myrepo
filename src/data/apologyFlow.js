@@ -136,17 +136,14 @@ export const feelingOptions = [
 export const POSITIVE_TONES = new Set(['positive'])
 
 /** Main letter body — shown before the animated heart */
-export const APOLOGY_LETTER_BODY = `Dear ❤️
+export const APOLOGY_LETTER_BODY = `Dear Sisodiya ji ❤️
 
-I know I made mistakes, and I'm truly sorry for hurting you. I never wanted to be the reason behind your tears or sadness.
+maan bhi jao yaar nhi lagta yaar mn tumhare bina yaar
+mujhe nhi chiye koi or na tumse acha na koi or mujhe bus tumhare sath hee rehena hai
+mujhe pata hai tum apnee ghar walo ki soch rahe ho per mee ye nhi bol raha unko dhoka doo 
+bus mujhe ek friend banker rehene doo ager mee tumhare kabil bana too mee aounga per mere alwaa koi nhi aana chiye apki jindgi meee
+kitna acha hoga na ager hum sub sahe karke last tk sath rahe 
 
-You mean more to me than words can express. I know a simple sorry can't fix everything, but I promise to learn from my mistakes and let my actions show you how much you mean to me.
-
-I still smile when I think about our beautiful memories, and I hope we can create many more someday.
-
-I don't expect you to forget everything overnight. Take all the time you need. Your feelings matter, and I'll never rush you to forgive me.
-
-I'm genuinely sorry. You deserve all the love and happiness in the world.`
 
 /** Closing signature — shown after the heart + wish line */
 export const APOLOGY_LETTER_CLOSING = `With love,
